@@ -2814,6 +2814,9 @@ a.mapboxgl-ctrl-logo {
 
 .wg-menu-item .image img {
     border-radius: 50%;
+    aspect-ratio: 4/4;
+    max-width: 60%;
+    object-fit: cover;
 }
 
 .wg-menu-item .title {
